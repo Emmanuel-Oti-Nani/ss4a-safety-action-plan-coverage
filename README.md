@@ -1,6 +1,6 @@
 # Safety Action Plan Coverage in Rural America: SS4A Awards Dataset, FY2022-FY2026
 
-**Status:** Released | Version 1.1.0 | DOI: [doi:10.5281/zenodo.24250593](https://doi.org/10.5281/zenodo.24250593)
+**Status:** Released | Version 1.1.0 | DOI: [doi:10.5281/zenodo.24250593](https://doi.org/10.5281/zenodo.24250593)  
 **Author:** Emmanuel Oti Nani (Independent Researcher, Springfield, Missouri, USA), ORCID [0009-0009-4175-8962](https://orcid.org/0009-0009-4175-8962)  
 **Author:** Sedinam Annie Barney (Independent Researcher), ORCID [0009-0001-1017-6451](https://orcid.org/0009-0001-1017-6451)
 
